@@ -1,0 +1,249 @@
+body {
+    box-sizing: border-box;
+    margin: auto;
+    padding: 1rem;
+    max-width: 375px;
+    font-size: 18px;
+    font-family: 'DM Sans', sans-serif;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 7%);
+}
+.card1{
+    margin: 10px 0px 20px 0px;
+    padding: 24px;
+    background-color: hsl(256, 67%, 59%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 16px;
+    text-align: center;
+}
+.card1 h1 {
+      font-size: 2.5rem;
+      font-weight: 500;
+      line-height: 1;
+      margin: 15px 0 0 5px;
+}
+.highlight{
+    color: hsl(39, 100%, 71%);
+}
+.stars{
+      font-size: 20px;
+      margin: 20px 0;
+      justify-content: space-between;
+}
+.stars span{
+    color: hsl(39, 100%, 71%);
+}
+.review{
+    margin: auto;
+}
+.card2 {
+    border: 0.5px solid lightgrey;
+    background-color: white;
+    padding: 20px 5px 5px 15px;
+    height:140px;
+    border-radius: 15px;
+    margin-top: 10px;
+    box-shadow: 0 4px 8px 0 lightgray, 0 6px 5px 0 lightgray;
+  
+}
+.card2 img{
+    height: 75px;
+    width: 250px;
+    
+}
+.card2 p{
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1;
+    margin: auto;
+}
+.card3{
+    background-color: hsl(39, 100%, 71%);
+    border-radius: 15px;
+    margin: 35px 0 35px 0;
+    padding: 10px 5px 5px 15px;
+    height: 196px;
+    overflow: hidden;
+}
+.card3 p{
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1;
+    margin: auto;
+    padding: 10px 0 0 0;
+}
+.card3 img{
+    height: 150px;
+    width: 200px;
+    position: relative;
+    top:10px;
+    border-radius: 10px;
+    
+}
+.card4{
+    height: 430px;
+    background-color:  hsl(254, 88%, 90%);
+    border-radius: 15px;
+     padding: 10px 20px 5px 20px;
+     margin-bottom: 35px;
+    
+}
+.card4 img{
+    height:240px;
+    width:290px;
+    border: 2px solid hsl(0, 0%, 100%);
+    border-radius: 15px;
+}
+.media{
+    text-align: center;
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1;
+}
+.card4 :nth-child(3){
+    margin: 10px 30px 0 15px;
+}
+.card5{
+    height: 360px;
+    background-color: hsl(256, 67%, 59%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+.card5 img{
+    height:200px;
+    width:200px;
+    margin: 30px 0 0 50px;
+    border: 2px solid hsl(0, 0%, 100%);
+    border-radius: 15px;
+}
+.card5 p {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 0.9;
+    padding-left: 60px;
+}
+.card6{
+    border: 0.5px solid lightgrey;
+    background-color: white;
+    padding: 20px 5px 5px 15px;
+    height:175px;
+    border-radius: 15px;
+    margin: 10px 0 35px 0;
+    box-shadow: 0 4px 8px 0 lightgray, 0 6px 5px 0 lightgray;
+}
+.no{
+    font-size: 33px;
+    font-weight: 600;
+    line-height: 1;
+    margin: auto;
+}
+.card6 p{
+    font-weight: 500;
+}
+.card6 img{
+    height: 65px;
+    width: 200px;
+}
+.card7{
+    background-color: hsl(31, 66%, 93%);
+    padding: 5px 5px 5px 25px;
+    border-radius: 15px;
+    height:250px;
+    margin-bottom: 35px;
+}
+.card7 p{
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 0.8;
+    letter-spacing: -0.1rem;
+}
+.card7 img{
+    height: 100px;
+    width: 200px;
+    padding: 5px 5px 5px 15px;
+    border-radius: 45px;
+}
+.card8{
+    height: 300px;
+    background-color: hsl(39, 100%, 71%);
+    color: hsl(0, 0%, 7%);
+    border-radius: 15px;
+    padding: 30px 5px 5px 25px;
+    margin-bottom: 35px;
+    
+}
+    
+.card8 p{
+    font-size: 33px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.1rem;
+    margin: auto;
+}
+.card8 img{
+    height:200px;
+    width:200px;
+    margin: 20px 0 0 5px;
+    border: 3px solid hsl(0, 0%, 100%);
+    border-radius: 15px;
+}
+ .attribution { 
+     font-size: 11px;
+     text-align: center; 
+ }
+    .attribution a { 
+        color: hsl(228, 45%, 44%); 
+    }
+     @media (min-width: 980px) {
+  body {
+      max-width: 980px;
+    
+  }
+  .grid-container{
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+ grid-template-rows: auto;
+ gap: 16px;
+      
+      
+      /* this is where you put the template areas */
+    grid-template-areas:
+  "card1 card1"
+  "card2 card3"
+  "card4 card5"
+  "card6 card7"
+  "card8 card8";
+     
+  }
+    /* link each element to its grid area */
+  .card1{ grid-area: card1;
+      
+  }
+  .card2{ grid-area: card2;
+         min-height: 100%;
+  }
+  .card3 { grid-area: card3;
+            min-height: 100%;
+  }
+  .card4    { grid-area: card4;
+               min-height: 100%;
+  }
+  .card5  { grid-area: card5;
+            min-height: 100%;
+      
+  }
+  .card6    { grid-area: card6;
+            min-height: 100%; 
+      
+  }
+  .card7   { grid-area: card7;
+            min-height: 100%; }
+    .card8{
+        grid-area: card8;
+        
+    }        
+}
+      
+  
+     
